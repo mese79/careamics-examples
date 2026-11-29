@@ -10,6 +10,8 @@ authors:
 repo: https://github.com/mese79/careamics-examples
 branch: main
 
+logo: images/careamics.png
+
 # Material for MkDocs palette. Any hex color works; uncomment to customise.
 # theme:
 #   palette:
@@ -42,6 +44,8 @@ dependencies:
 # widget_defaults:
 #   MyWidget:
 #     some_param: 42
+
+shell: mkdocs   # or zensical (opt-in; needs marimo-book[zensical])
 
 toc:
   - file: content/intro.md

@@ -30,15 +30,16 @@ jobs:
 
       # If your notebooks depend on other libraries to execute (numpy,
       # pandas, your domain packages), install them here too:
-      # - name: Install notebook dependencies
-      #   run: pip install -r requirements.txt
+      - uses: astral-sh/setup-uv@v3
+      - name: Install python dependencies
+        run: uv sync --all-extras --all-groups --all-packages
 
       - name: Build site
-        run: marimo-book build --strict
+        run: marimo-book build -o public --strict
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: public
 
   deploy:
     needs: build
