@@ -23,10 +23,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Install marimo-book
-        run: pip install marimo-book
+      # - name: Install marimo-book
+      #   run: pip install marimo-book
 
       # If your notebooks depend on other libraries to execute (numpy,
       # pandas, your domain packages), install them here too:
@@ -35,7 +35,7 @@ jobs:
         run: uv sync --all-extras --all-groups --all-packages
 
       - name: Build site
-        run: marimo-book build -o public --strict
+        run: uv run marimo-book build -o public --strict
 
       - uses: actions/upload-pages-artifact@v3
         with:
