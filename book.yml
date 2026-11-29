@@ -2,12 +2,13 @@ title: CAREamics Examples
 description: A static site built from marimo notebooks + Markdown.
 authors:
   - name: Mehdi Seifi
+    email: mehdi.seifi@fht.org
 
 # Uncomment + fill in to enable repo-aware launch buttons (molab / GitHub /
 # Download) on every .py page. The branch is where molab will resolve
 # against; if you're working on a feature branch, change it here.
-# repo: https://github.com/your-org/your-repo
-# branch: main
+repo: https://github.com/mese79/careamics-examples
+branch: main
 
 # Material for MkDocs palette. Any hex color works; uncomment to customise.
 # theme:
