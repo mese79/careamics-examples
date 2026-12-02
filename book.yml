@@ -45,7 +45,7 @@ dependencies:
 #   MyWidget:
 #     some_param: 42
 
-shell: mkdocs   # or zensical (opt-in; needs marimo-book[zensical])
+shell: zensical   # mkdocs or zensical (opt-in; needs marimo-book[zensical])
 
 toc:
   - file: content/intro.md

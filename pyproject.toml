@@ -11,7 +11,7 @@ dependencies = [
     "careamics>=0.3.5",
     "careamics-portfolio>=0.0.15",
     "jupyter>=1.1.1",
-    "marimo-book[linkcheck,pdf]>=0.1.48",
+    "marimo-book[zensical,linkcheck]>=0.1.48",
 ]
 
 # [project.scripts]
